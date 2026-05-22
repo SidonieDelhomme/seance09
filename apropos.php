@@ -13,7 +13,8 @@
 <div class="presentation">
     <p> Mon groupe: TPD </br>
         Mon identifiant: mmi25d01 </br>
-        Mes nom et prenom: Delhomme Sidonie </p>
+        Mes nom et prenom: Delhomme Sidonie </br>
+        Date et heure: 22 mai à 11h50</p>
 
 </body>
 </html>
